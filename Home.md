@@ -16,4 +16,8 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 
 * `afester.javafx.examples.border.BorderExample` - An example which demonstrates how to add a border to a JavaFX node, including 9-patch scaling. See [9-patch scaling in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/14/9-patch-scaling-in-javafx.html) for more information.
 
-* ` afester.javafx.examples.colorchannels.ColorChannelsExample` - An example which shows how to separate an image into its red, green and blue color channels. See [Separating color channels in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/20/separating-color-channels-in-javafx.html) for more information.
+* `afester.javafx.examples.colorchannels.ColorChannelsExample` - An example which shows how to separate an image into its red, green and blue color channels. See [Separating color channels in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/20/separating-color-channels-in-javafx.html) for more information.
+
+* `afester.javafx.examples.svg.SvgLoaderResultViewer` - An application which shows the result of a scene graph which has been loaded with the SVG loader. The svg file can be selected from the file system, and the result can be scaled.
+
+* `afester.javafx.examples.layouts.LayoutExamples` - An example which shows the different layout algorithms (panes) supported by JavaFX.
