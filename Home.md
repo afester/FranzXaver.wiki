@@ -11,3 +11,9 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 * SnapSlider - a Slider based component which makes sure that the final slider value is properly delivered to the application.
 
 * ColorSeparator - a tool class which separates a given JavaFX image into its color channels and returns distinct images for each color channel.
+
+### Which examples are currently available?
+
+* `afester.javafx.examples.border.BorderExample` - An example which demonstrates how to add a border to a JavaFX node, including 9-patch scaling. See [9-patch scaling in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/14/9-patch-scaling-in-javafx.html) for more information.
+
+* ` afester.javafx.examples.colorchannels.ColorChannelsExample` - An example which shows how to separate an image into its red, green and blue color channels. See [Separating color channels in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/20/separating-color-channels-in-javafx.html) for more information.
