@@ -8,7 +8,7 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 
 * [SvgLoader](SvgLoader) - An Apache Batik based SVG loader which reads svg files and returns a JavaFX scene graph according to the svg file. With this library, its possible to author JavaFX components with an SVG authoring tool like Inkscape and create new controls based on the svg file.
 
-* SnapSlider - a Slider based component which makes sure that the final slider value is properly delivered to the application.
+* SnapSlider - a [`javafx.scene.control.Slider`](https://docs.oracle.com/javase/8/javafx/api/javafx/scene/control/Slider.html) based component which makes sure that the final slider value is properly delivered to the application.
 
 * ColorSeparator - a tool class which separates a given JavaFX image into its color channels and returns distinct images for each color channel.
 
