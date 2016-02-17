@@ -8,4 +8,4 @@
 * Sometimes SVG authoring tools save text as `<flowRoot>` element, not as `<text>`.
   Apache Batik does not seem to support <flowRoot> - a workaround is to convert
   the `<flowRoot>` to a `<text>` element.
-  See also [How does inkscape decide whether to use flowroot or text?](http://www.example.org)
+  See also [How does inkscape decide whether to use flowroot or text?](http://graphicdesign.stackexchange.com/questions/21662/how-does-inkscape-decide-whether-to-use-flowroot-or-text)
