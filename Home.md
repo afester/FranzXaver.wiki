@@ -6,7 +6,7 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 
 ### Which components are currently available?
 
-* SvgLoader - An Apache Batik based SVG loader which reads svg files and returns a JavaFX scene graph according to the svg file. With this library, its possible to author JavaFX components with an SVG authoring tool like Inkscape and create new controls based on the svg file.
+* [SvgLoader](SvgLoader) - An Apache Batik based SVG loader which reads svg files and returns a JavaFX scene graph according to the svg file. With this library, its possible to author JavaFX components with an SVG authoring tool like Inkscape and create new controls based on the svg file.
 
 * SnapSlider - a Slider based component which makes sure that the final slider value is properly delivered to the application.
 
