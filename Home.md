@@ -27,7 +27,7 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 
 * `afester.javafx.examples.layouts.LayoutExamples` - An example which shows the different layout algorithms (panes) supported by JavaFX.
 
-* `afester.javafx.examples.svg.TigerExample`
+* `afester.javafx.examples.svg.TigerExample` - The most simple SVG example which loads an SVG file and renders it as a JavaFX scene graph.
 
 * `afester.javafx.examples.animation.counter.AnimatedCounter` - An example which animates a sequence of bitmap graphics to show a count down counter.
 
