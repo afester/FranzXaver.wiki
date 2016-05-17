@@ -13,6 +13,10 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 
 * ColorSeparator - a tool class which separates a given JavaFX image into its color channels and returns distinct images for each color channel.
 
+* Meter - an example for a custom control which uses the SvgLoader to implement an analog meter.
+
+* MultiSegmentPanel - an example for a custom control which uses the SvgLoader to implement a 7 segment and a 14 segment display.
+
 ### Which examples are currently available?
 
 * `afester.javafx.examples.border.BorderExample` - An example which demonstrates how to add a border to a JavaFX node, including 9-patch scaling. See [9-patch scaling in JavaFX](http://www.software-architect.net/blog/article/date/2015/11/14/9-patch-scaling-in-javafx.html) for more information.
@@ -22,3 +26,16 @@ I did not want to create yet another "MyJavaFXExamples", "JavaFXComponents" or s
 * `afester.javafx.examples.svg.SvgLoaderResultViewer` - An application which shows the result of a scene graph which has been loaded with the SVG loader. The svg file can be selected from the file system, and the result can be scaled.
 
 * `afester.javafx.examples.layouts.LayoutExamples` - An example which shows the different layout algorithms (panes) supported by JavaFX.
+
+* `afester.javafx.examples.svg.TigerExample`
+
+* `afester.javafx.examples.animation.counter.AnimatedCounter` - An example which animates a sequence of bitmap graphics to show a count down counter.
+
+* `afester.javafx.examples.animation.game.DrivingCar` - An example which shows a simple animation of a driving car where the car can be controlled with the cursor keys (speed and left/right).
+
+* `afester.javafx.examples.animation.game.BouncingBall` - An example which shows an animated ball which can be bounced through a platform which can be moved with the cursor keys.
+
+* `afester.javafx.examples.components.sevensegment.SegmentDisplay` - An example which shows stylable 7-segment and 14-segment displays.
+
+* `afester.javafx.examples.components.meter.MeterSample` - An example which shows the analog meter.
+
