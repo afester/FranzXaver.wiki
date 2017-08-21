@@ -1,3 +1,5 @@
+<font color="red">NOTE: The documentation has moved to http://afester.github.io/FranzXaver</font>
+
 ![Logo](https://github.com/afester/FranzXaver/blob/develop/Examples/logo.png)
 ### What is it?
 FranzXaver is a library of JavaFX components and tools, and also includes a collection of JavaFX example applications. Some of the examples are pure JavaFX API examples, others are using the components provided by the FranzXaver library.
